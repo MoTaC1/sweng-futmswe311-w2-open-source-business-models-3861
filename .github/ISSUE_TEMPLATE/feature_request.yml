@@ -1,0 +1,41 @@
+name: Feature Request
+description: Suggest a new feature or improvement for the campus transit platform
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to suggest a feature!
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to Be Solved
+      description: What problem or limitation are you experiencing?
+      placeholder: Clearly describe the problem...
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Explain the feature or improvement you would like.
+      placeholder: Describe your proposed feature...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Solutions
+      description: Have you considered other ways to solve this problem?
+      placeholder: Describe any alternatives...
+    validations:
+      required: false
+  - type: textarea
+    id: expected_impact
+    attributes:
+      label: Expected Benefits and Impact
+      description: Explain how this feature would benefit students, drivers, or university transport administrators.
+      placeholder: Who will benefit and how?
+    validations:
+      required: true
